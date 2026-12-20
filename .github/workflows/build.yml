@@ -106,7 +106,7 @@ jobs:
       - name: Assemble plugin directory
         run: |
           mkdir -p "${UUID}.sdPlugin"
-          cp -r assets/* "${UUID}.sdPlugin/"
+          cp -r assets/* LICENSE "${UUID}.sdPlugin/"
           # Universal supersedes the per-arch macOS slices; keep payload small.
           rm -f binaries/opendeck-rotary-generic-x86_64-apple-darwin \
                 binaries/opendeck-rotary-generic-aarch64-apple-darwin

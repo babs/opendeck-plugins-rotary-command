@@ -59,4 +59,4 @@ CI workflow originally inspired by [OpenActionPlugins/mpris](https://github.com/
 
 ## License
 
-MIT
+[MIT](LICENSE)

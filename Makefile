@@ -9,6 +9,7 @@ PLUGIN_DIR = $(UUID).sdPlugin
 build:
 	rm -rf $(OUTPUT)
 	cp -r assets $(OUTPUT)
+	cp LICENSE $(OUTPUT)/
 	@cargo build --release --target $(TARGET)
 	cp target/$(TARGET)/release/$(BINARY) $(OUTPUT)/$(BINARY)-$(TARGET)
 
