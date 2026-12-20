@@ -32,14 +32,7 @@
 			"PropertyInspectorPath": "propertyInspector/rotary.html",
 			"States": [
 				{ "Image": "icons/rotary" }
-			],
-			"Encoder": {
-				"TriggerDescription": {
-					"Rotate": "CW / CCW Command",
-					"Push": "Press Command",
-					"LongTouch": "Long Press Command"
-				}
-			}
+			]
 		}
 	]
 }
