@@ -17,6 +17,11 @@ All four commands are configured per-instance via the property inspector.
 
 Download `info.degois.damien.opendeck.plugins.rotary-command.zip` from the [releases page](../../releases) and install it through OpenDeck.
 
+> **Upgrading from 1.1.0 or earlier on OpenDeck 2.13 or later.** OpenDeck stores the
+> touch-strip layout with each placed dial. If a dial still shows its title
+> pinned top-left after the upgrade, remove the action and add it again; note
+> its four commands first, they are not carried over.
+
 ### From source (Linux)
 
 Requires the Rust toolchain. The supplied Makefile only knows the Linux XDG
